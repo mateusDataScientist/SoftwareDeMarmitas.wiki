@@ -1,6 +1,7 @@
 **Possíveis Classes Candidatas**
 
 Assinante
+
 Assinatura
 ValidaCelular
 Endereco
